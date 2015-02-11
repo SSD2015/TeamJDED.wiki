@@ -2,7 +2,7 @@
 The participant of the eXceed Camp, Instructor and Student that who have a smartphone, notebook and Tablet. 
 
 ##What is the need?##
-The Web Application For the Exceed Camp For SKE students. We are going to make the Application to rate the score of each group and give the rank of each group from the score. Because previous years we used the paper for Exceed Camp Vote then it waste the time and slow for calculate score. This Application will reduce the time that we use for vote and make it convenient.
+The Web Application For the Exceed Camp For SKE students. We are going to make the Application to rate the score of each group and give the rank of each group from the score. 
 
 ##WHAT IS IT?##
 
