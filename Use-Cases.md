@@ -1,7 +1,8 @@
 # **User**
 
-**UC1** : Vote score  
-Description: Assume that voter has been register already. Voter select vote score button. Application screen show list of group with a little bit description. Voter have to vote (1 person per 1 vote) by fill username(register username) and select radio button then select submit button for submit score.
+**UC1** : Vote for Project  
+Precondition: Voter has registered already. 
+Voter selects to vote for project. Application screen shows list of contestants with a brief description. Voter have to vote (1 person per 1 vote) by fill username(register username) and select radio button then select submit button for submit score.
 
 **UC2**: Edit vote  
 Description: Voter select vote score button.Voter will see group has been vote before.Then select new group that voter want to vote.Radiobutton select will be change and submit score again. After times up voter can’t change a vote score.
