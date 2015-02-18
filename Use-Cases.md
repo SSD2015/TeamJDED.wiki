@@ -7,7 +7,7 @@ Voter selects to vote for project. Application screen shows list of contestants 
 **UC2**: Edit vote  
 Description: Voter select vote score button.Voter will see group has been vote before. Then select new group that voter want to vote. Radio button select will be change and submit score again. After times up voter can’t change a vote score.
 
-**UC3**: Register  
+**UC3**: Register 
 Description: User can register in 3 position Student (Voter), Guest(Voter) and Group project .For Voter user can register by name and Student ID,if voter is a guest only fill name in the blank, System will auto generate ID. Group project can register by group’s name, password.
 
 **UC4**: Watch Project description  
