@@ -18,7 +18,7 @@ Description: To Access team project description.The first click vote button and 
 Description: Leader group select team management button. Fill group’s name and password in the blank. Then click login button.
 
 **UC6**: Edit Team's project description  
-Description: Assume that login team success. Edit your team description(Add some picture and more). Then click submit. Team’s name can’t edit.
+Description: Assume that login team success. Edit your team project description(Add some picture and more). Then click submit. Team’s name can’t edit.
 
  
 # **Admin**
