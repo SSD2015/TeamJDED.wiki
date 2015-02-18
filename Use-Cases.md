@@ -1,8 +1,7 @@
 # **User**
 
 **UC1** : Vote for Project  
-Precondition: Voter has registered already. 
-Voter selects to vote for project. Application screen shows list of contestants with a brief description. Voter have to vote (1 person per 1 vote) and select radio button then select submit button for submit score.
+Description: Voter has registered already. Voter selects to vote for project. Application screen shows list of contestants with a brief description. Voter have to vote (1 person per 1 vote) and select radio button then select submit button for submit score.
 
 **UC2**: Edit vote  
 Description: Voter select vote score button.Voter will see group has been vote before. Then select new group that voter want to vote. Radio button select will be change and submit score again. After times up voter can’t change a vote score.
@@ -15,14 +14,14 @@ Description: To Access group project description.The first click vote button and
 
 # **Group project**
 
-**UC5**: Group logins  
-Description: Leader group select Group management button. Application screen show logins page. Fill group’s name and password in the blank.
+**UC5**: Group Project login
+Description: Leader group select Group management button. Fill group’s name and password in the blank. Then click login button.
 
-**UC6**: Edit group description  
-Description: Assume that logins group success. Edit your group description(Add picture and more). Then click submit. Group’s name can’t edit.
+**UC6**: Edit group project description  
+Description: Assume that login group success. Edit your group description(Add picture and more). Then click submit. Group’s name can’t edit.
 
  
 # **Admin**
 
 **UC7**: Set time  
-Description: Assume logins admin page already. Admin select time in countdown timer then click submit.Timer will countdown.
+Description: Assume login admin page already. Admin select time in countdown timer then click submit.Timer will countdown.
