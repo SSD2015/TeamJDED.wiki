@@ -12,7 +12,7 @@ Description: User can register in 3 position Student (Voter), Guest(Voter) and T
 **UC4**: Watch team's project description  
 Description: To Access team project description.The first click vote button and screen will show vote score page. Select team name to watch team project description. 
 
-# **Group project**
+# **Team**
 
 **UC5**: Team login  
 Description: Leader group select team management button. Fill group’s name and password in the blank. Then click login button.
