@@ -14,7 +14,7 @@ Description: To Access group project description.The first click vote button and
 
 # **Group project**
 
-**UC5**: Group Project login
+**UC5**: Group Project login  
 Description: Leader group select Group management button. Fill group’s name and password in the blank. Then click login button.
 
 **UC6**: Edit group project description  
