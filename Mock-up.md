@@ -14,7 +14,7 @@
 
 ![](https://dl.dropboxusercontent.com/u/92555721/SSD_pic/06.png)
 
-###Admin
+###Team
 
 ![](https://dl.dropboxusercontent.com/u/92555721/SSD_pic/07.png)
 
