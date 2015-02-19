@@ -23,3 +23,6 @@
 ![](https://dl.dropboxusercontent.com/u/92555721/SSD_pic/09.png)
 
 ![](https://dl.dropboxusercontent.com/u/92555721/SSD_pic/10.png)
+
+Interface flow:  
+https://docs.google.com/drawings/d/1sRYCIbRwlCo4pu4g7Uk6I9VwCO75xtIyNlbJ61C6iA4/edit?usp=sharing
