@@ -25,3 +25,9 @@ Description: Assume that login team success. Edit your team project description(
 
 **UC7**: Set time  
 Description: Assume login admin page already. Admin select time in countdown timer then click submit.Timer will countdown.
+
+**UC8**: User management  
+Description: Admin select user management page, Admin select edit or delete user.
+
+**UC9**: Team management  
+Description: Admin select team management page, Admin select edit or delete team.
