@@ -16,5 +16,5 @@
   
 - Score  
   
--Time duration  
+- Time duration  
   
