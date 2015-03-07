@@ -1,20 +1,20 @@
--exceed camp  
+- exceed camp  
   
--exceed vote  
+- exceed vote  
   
--user (Voter):Student,Visitor  
+- user (Voter):Student,Visitor  
   
--admin(Staff)
+- admin(Staff)
     
--voting  
+- voting  
     
--Frontend  
+- Frontend  
  
--Backend  
+- Backend  
   
--Group/Group member  
+- Group/Group member  
   
--Score  
+- Score  
   
 -Time duration  
   
