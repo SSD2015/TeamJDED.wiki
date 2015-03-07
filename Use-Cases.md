@@ -11,11 +11,11 @@ Description: To Access team project description.The first click vote button and 
  
 # **Admin**
 
-**UC7**: Set time  
+**UC4**: Set time  
 Description: Assume login admin page already. Admin select time in countdown timer then click submit.Timer will countdown.
 
-**UC8**: User management  
+**UC5**: User management  
 Description: Admin select user management page, Admin select edit or delete user.
 
-**UC9**: Team management  
+**UC6**: Team management  
 Description: Admin select team management page, Admin select edit or delete team.Amin can edit team description.
