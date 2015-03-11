@@ -10,9 +10,9 @@
 - RE2: Website Should not be crash.
 
 **Performance**  
-- PE1: Voter can vote success in 1second.
+- PE1: Voter can vote success in  3 seconds.
 - PE2: Server can supports all voter in eXceed camp.
 
 **Supportability**  
-- SU1: Support Thai And English language.
+- SU1: Support Thai and English language.
 - SU2: Support Smartphone(iOS and Android), PC, Notebook.
