@@ -8,14 +8,11 @@ The Web Application For the Exceed Camp For SKE students. We are going to make t
 
 ###Requirement###
 
-- Support on Mobile Phone(iOS, Android), PC, Notebook.  
-- Time to vote.  
-- Everyone that have mobile phone can vote.  
-- Suggestion Blog.  
-- 1 man 1 vote.  
-- Each group have some picture to see a detail.  
-- Name of group, location and name of member in group.  
-- Type of voter.  
+- User can make a vote.  
+- Admin can manage voting time.  
+- Show summary score when time is over.  
+- Only Admin can add user and team.  
+- Admin can manage team description.  
 
 ###Optional###
 
